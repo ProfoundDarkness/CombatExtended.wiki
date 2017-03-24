@@ -1,6 +1,7 @@
 Meant to be a listing of what aspects of this project I'm looking to work on next...
 * Fix poor performance regarding the new generic defs on the UI (They are REALLY slow).
 * Sort list of Loadouts when displayed for users (UI only sort).  Default (Nothing) first.
+* Have ammo added via the Gun's hover menu automatically add enough for a clip like how Generic Ammo works atm.
 * Add an auto-reload mechanic to Loadout JobGiver.
 
     Concept is that if a pawn's weapon has ammo that they have a loadout defined for they will automatically reload assuming their inventory contains that ammo.
