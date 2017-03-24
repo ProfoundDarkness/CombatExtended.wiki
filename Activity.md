@@ -1,4 +1,7 @@
-Meant to be a listing of what aspects of this project I'm looking to work on next...
+Working on list:
+* Nothing special atm.
+
+Stuff I'm thinking about/planning to work on.
 * Fix poor performance regarding the new generic defs on the UI (They are REALLY slow).
 * Sort list of Loadouts when displayed for users (UI only sort).  Default (Nothing) first.
 * Have ammo added via the Gun's hover menu automatically add enough for a clip like how Generic Ammo works atm.
