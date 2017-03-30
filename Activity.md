@@ -11,7 +11,6 @@ Working on list:
     (In general)If a gun's ammo isn't in the inventory, check if that ammo has a loadout (not just HoldTracker).  If not but there is ammo in inventory which the gun can fit, perform a reload with ammo that can fill the gun's capacity (which will end up dropping ammo not in Loadout/Holdtracker).
 
 Stuff I'm thinking about/planning to work on.
-* Fix poor performance regarding the new generic defs on the UI (They are REALLY slow).
 * Have ammo added via the Gun's hover menu automatically add enough for a clip like how Generic Ammo works atm.
 * Add an auto-reload mechanic to Loadout JobGiver.
 
