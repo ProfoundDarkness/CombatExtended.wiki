@@ -1,3 +1,6 @@
+Done (in Loadouts_AutoReloadJob+ branch):
+* Loadouts are sorted for the user with default on top.
+
 Working on list:
 * Had some thoughts regarding automatic unload.  We do the reload check after all drop and pickup activities.  If the inventory state were completely valid we wouldn't even need to check loadouts but we do need to since guns won't unload their not in loadout ammo automatically.    
     So the rough plan is, after drop/pickup code enumerate all CompAmmoUsers which store ammo internally on the pawn.  If gun's ammo is low look in inventory for matching ammo, if found and is enough to top off the gun's ammo execute reload.  We can do this without checking loadouts because we know the inventory itself is in a valid state, though there could be ammo there that the pawn was forced to pickup, that's OK at this stage.
@@ -5,7 +8,6 @@ Working on list:
 
 Stuff I'm thinking about/planning to work on.
 * Fix poor performance regarding the new generic defs on the UI (They are REALLY slow).
-* Sort list of Loadouts when displayed for users (UI only sort).  Default (Nothing) first.
 * Have ammo added via the Gun's hover menu automatically add enough for a clip like how Generic Ammo works atm.
 * Add an auto-reload mechanic to Loadout JobGiver.
 
