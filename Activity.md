@@ -1,5 +1,9 @@
 Done (in Loadouts_AutoReloadJob+ branch):
 * Loadouts are sorted for the user with default on top.
+* Addressed performance issues due to Generics, mostly in the Manage Loadouts UI.
+    * Added an optimization to Ammo LoadoutGenericDef lambda.
+    * Modified ManageLoadout UI to only check 1 generic for if an item satisfies it per frame (spread load over time).
+    * Modified both Generic and Specific testing to break out of looking for more items if even one item is found which satisfies the request instead of gathering EVERY matching item. 
 
 Working on list:
 * Had some thoughts regarding automatic unload.  We do the reload check after all drop and pickup activities.  If the inventory state were completely valid we wouldn't even need to check loadouts but we do need to since guns won't unload their not in loadout ammo automatically.    
