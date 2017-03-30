@@ -6,8 +6,6 @@ Done (in Loadouts_AutoReloadJob+ branch):
     * Modified both Generic and Specific testing to break out of looking for more items if even one item is found which satisfies the request instead of gathering EVERY matching item. 
     * Ammo added via float menu "Add ammo for ..." sets a clip's worth of ammo for that gun.  Should Fall back to defaultAmmoCount if the weapon doesn't use magazines.
 
-* Have ammo added via the Gun's hover menu automatically add enough for a clip like how Generic Ammo works atm.
-
 Working on list:
 * Had some thoughts regarding automatic unload.  We do the reload check after all drop and pickup activities.  If the inventory state were completely valid we wouldn't even need to check loadouts but we do need to since guns won't unload their not in loadout ammo automatically.    
     So the rough plan is, after drop/pickup code enumerate all CompAmmoUsers which store ammo internally on the pawn.  If gun's ammo is low look in inventory for matching ammo, if found and is enough to top off the gun's ammo execute reload.  We can do this without checking loadouts because we know the inventory itself is in a valid state, though there could be ammo there that the pawn was forced to pickup, that's OK at this stage.
