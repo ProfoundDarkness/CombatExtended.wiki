@@ -4,6 +4,9 @@ Done (in Loadouts_AutoReloadJob+ branch):
     * Added an optimization to Ammo LoadoutGenericDef lambda.
     * Modified ManageLoadout UI to only check 1 generic for if an item satisfies it per frame (spread load over time).
     * Modified both Generic and Specific testing to break out of looking for more items if even one item is found which satisfies the request instead of gathering EVERY matching item. 
+    * Ammo added via float menu "Add ammo for ..." sets a clip's worth of ammo for that gun.  Should Fall back to defaultAmmoCount if the weapon doesn't use magazines.
+
+* Have ammo added via the Gun's hover menu automatically add enough for a clip like how Generic Ammo works atm.
 
 Working on list:
 * Had some thoughts regarding automatic unload.  We do the reload check after all drop and pickup activities.  If the inventory state were completely valid we wouldn't even need to check loadouts but we do need to since guns won't unload their not in loadout ammo automatically.    
@@ -11,7 +14,6 @@ Working on list:
     (In general)If a gun's ammo isn't in the inventory, check if that ammo has a loadout (not just HoldTracker).  If not but there is ammo in inventory which the gun can fit, perform a reload with ammo that can fill the gun's capacity (which will end up dropping ammo not in Loadout/Holdtracker).
 
 Stuff I'm thinking about/planning to work on.
-* Have ammo added via the Gun's hover menu automatically add enough for a clip like how Generic Ammo works atm.
 * Add an auto-reload mechanic to Loadout JobGiver.
 
     Concept is that if a pawn's weapon has ammo that they have a loadout defined for they will automatically reload assuming their inventory contains that ammo.
