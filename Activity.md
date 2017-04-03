@@ -22,3 +22,4 @@ Next up list:
 Bug hunting related to loadouts.  I've found a handful of bugs that need to be sorted out.
 * When deleting a loadout that is assigned to a pawn.
 * The top most edit button on the Assignment tab. (Probably because the default loadout is no longer editable.)
+* New error when a pawn picks up some ammo...
