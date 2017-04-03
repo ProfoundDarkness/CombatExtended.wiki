@@ -17,3 +17,8 @@ Stuff I'm thinking about/planning to work on.
     Since the pickup and drop code are destructive to said Dictionary would need to copy it for each use.  Unknown cost to clone a dictionary vs inventory size enumeration each time... might not be worth it.
 * Create new loadout based on a pawn's storage state (equipment, inventory).  Karim had the idea of putting the button that does this in the Gear tab.  Probably on the same vertical level as the word Inventory (right below Apparel).
 * Figure out the SK auto ammo pickup by pawns with empty loadouts, try to get it to use Generic Ammo LoadoutSlot which aims to pickup/keep ready x clips worth of ammo for their equipped gun.
+
+Next up list:
+Bug hunting related to loadouts.  I've found a handful of bugs that need to be sorted out.
+* When deleting a loadout that is assigned to a pawn.
+* The top most edit button on the Assignment tab. (Probably because the default loadout is no longer editable.)
